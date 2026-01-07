@@ -1,0 +1,37 @@
+{
+  "name": "vicky-gemini-agent",
+  "version": "1.0.0",
+  "description": "Agente conversacional con Gemini AI para recolección de datos crediticios",
+  "main": "handler.py",
+  "scripts": {
+    "deploy:dev": "serverless deploy --stage dev",
+    "deploy:prod": "serverless deploy --stage prod",
+    "remove:dev": "serverless remove --stage dev",
+    "remove:prod": "serverless remove --stage prod",
+    "logs:chat": "serverless logs -f chat --tail --stage dev",
+    "logs:history": "serverless logs -f getHistory --tail --stage dev",
+    "info": "serverless info --stage dev",
+    "test:local": "python3 test_local.py"
+  },
+  "keywords": [
+    "gemini",
+    "ai",
+    "serverless",
+    "aws",
+    "lambda",
+    "chatbot"
+  ],
+  "author": "Grupo Real Colombia",
+  "license": "PRIVATE",
+  "devDependencies": {
+    "serverless": "^3.38.0",
+    "serverless-python-requirements": "^6.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/vicky-gemini-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/vicky-gemini-agent/issues"
+  }
+}
